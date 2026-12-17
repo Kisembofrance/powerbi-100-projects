@@ -1,0 +1,4 @@
+﻿Date,Site_ID,Region,Throughput_Mbps,Availability_Pct
+2026-12-15,KLA-001,Central,890.1,99.98
+2026-12-15,KLA-002,Central,N/A,98.40
+2026-12-15,GUL-007,Northern,375.8,99.72
